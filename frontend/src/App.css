@@ -1,0 +1,99 @@
+/* ---- General Layout ---- */
+.app {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f9fc;
+}
+
+/* ---- Sidebar ---- */
+.sidebar {
+  width: 200px;
+  background: linear-gradient(to bottom, #001f3f, #004080);
+  color: white;
+  padding: 20px;
+  overflow-y: auto; /* makes it scrollable vertically */
+  scrollbar-width: thin;
+  scrollbar-color: #00bfff #001f3f;
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: #00bfff;
+  border-radius: 10px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.sidebar button:hover {
+  background-color: #0056b3;
+}
+
+/* ---- Main Content ---- */
+.main {
+  flex: 1;
+  padding: 40px;
+  background: white;
+  border-left: 2px solid #ccc;
+  overflow-y: auto;
+  animation: slideIn 0.5s ease; /* slide animation */
+}
+
+/* ---- Animation ---- */
+@keyframes slideIn {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ---- Form and Buttons ---- */
+button {
+  cursor: pointer;
+}
+
+.content button {
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #00a86b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.content input {
+  display: block;
+  width: 250px;
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.content h2 {
+  color: #003366;
+}
